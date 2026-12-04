@@ -1,0 +1,21 @@
+import random
+ten=input('Nhập tên bệnh nhân:')
+gioi_tinh=input('Nhập giới tính:')
+nam_sinh=input('Nhập năm sinh:')
+sdt=input('Nhập số điện thoại:')
+email=input('Nhập email:')
+trieu_chung=input('Nhập triệu chứng ban đầu:')
+chi_phi=input('Nhập chi phí khám:')
+ma_bn=f"BN{nam_sinh}{random.randint(100,999)}"
+nam_sinh=int(nam_sinh)
+chi_phi=float(chi_phi)
+def the_benh_nhan ():
+    print('--- THẺ BỆNH NHÂN ---')
+    print(f'Mã BN : {ma_bn}')
+    print(f'Tên :{ten} ({type(ten).__name__})')
+    print(f'Giới tính :{gioi_tinh} ({type(gioi_tinh).__name__})')
+    print(f'Năm sinh :{nam_sinh} ({type(nam_sinh).__name__})')
+    print(f'Số điện thoại :{sdt} ({type(sdt).__name__})')
+    print(f'Triệu chứng ban đầu :{trieu_chung} ({type(trieu_chung).__name__})')
+    print(f'Chi phí khám :{chi_phi} ({type(chi_phi).__name__})')
+the_benh_nhan()    
